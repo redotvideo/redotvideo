@@ -23,6 +23,7 @@ RedotVideo builds Android apps for entertainment discovery, movie and series org
 | Flixbaba AIMovies & Series | Android entertainment app | Helps users discover entertainment topics and keep track of movie and series interests. | [Flixbaba AIMovies & Series on Google Play](https://play.google.com/store/apps/details?id=com.flixbabaai.flixbabamoviesai) |
 | GooJara: Movies & TV Trailers | Trailer and media guide app | Focused on trailers, entertainment browsing, and simple media discovery on Android. | [GooJara: Movies & TV Trailers on Google Play](https://play.google.com/store/apps/details?id=space.hairrevivederby.goojara) |
 | Onion Play AIMovies & TV Shows | Video and media tool | A lightweight app for exploring entertainment guides, recommendations, and title organization. | [Onion Play AIMovies & TV Shows on Google Play](https://play.google.com/store/apps/details?id=com.onionplay.onionplaymoviesai) |
+| Magis TV | Android entertainment app | Helps users browse entertainment information, media guides, and simple organization tools on Android. | [Magis TV on Google Play](https://play.google.com/store/apps/details?id=com.magistvai.magisttv) |
 
 ## App Categories
 
